@@ -1,0 +1,26 @@
+{
+    "values": {
+        "n_trees": 1,
+        "max_depth": null,
+        "real_max_depth": 12,
+        "seed": 2,
+        "accuracy test": 0.7492857142857143,
+        "accuracy train": 0.97,
+        "solve_status": "OPTIMAL",
+        "mean-error": 0.1936842105263159,
+        "random_error": 0.2533105263157894,
+        "solve_duration_time": 1.273916244506836
+    },
+    "meta": {
+        "dataset": "adult",
+        "bagging": false,
+        "train_size": 100,
+        "timeout_s": 1800,
+        "threads": 4,
+        "wall_time_s": 1.3291242122650146,
+        "scored_as_random_baseline": false,
+        "sklearn": "1.9.1",
+        "numpy": "2.5.5",
+        "ortools": "9.15.6755"
+    }
+}

@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#Authors original files
+!compare_local.py
+!data_extraction_from_rf_experimen
+!draft_colab.ipynb
+!make_charts.py
+!run_cell.py
+
+data/
+figures/
+results/results_bench/
+results/results_bench_scalability/
+results_cp-sat/
+results_milp/
+results_partial_attributes/
+results_partial_examples/
+tables/
+datasets_infos.py
+DRAFT.py
+LICENSE
+local_config.py
+main_expes_batch.sh
+minimal_example.py
+minimal_example_non_binary.py
+plot_results_partial_reconstr.py
+plot_results_target_models_perfs.py
+plot_results_v2.py
+requirements.txt
+scalability_tab.py
+table_comp_milp_cp.py
+table_runtimes_fails_per_depth.py
+table_runtimes_fails_per_ntrees.py
+test_Bagging.py
+test_NoBagging.py
+trees_figures_paper.py
+utils.py
