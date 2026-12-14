@@ -224,7 +224,7 @@ __marimo__/
 
 #Authors original files
 !compare_local.py
-!data_extraction_from_rf_experimen
+!data_extraction_from_rf_experiments.py
 !draft_colab.ipynb
 !make_charts.py
 !run_cell.py
